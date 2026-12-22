@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+ 
+
+<title>Sorry Meenu Akka 💛</title>
+<link rel="icon" type="image/png" href="https://png.pngtree.com/png-clipart/20250109/original/pngtree-depressed-sad-face-emoji-expression-symbol-png-image_18965273.png">
+
+ 
+
+<style>
+
+* {
+
+    box-sizing: border-box;
+
+}
+
+ 
+
+body {
+
+    margin: 0;
+
+    min-height: 100vh;
+
+    display: grid;
+
+    place-items: center;
+
+    background: radial-gradient(#f4d88c, #fff4c9);
+
+    font-family: Georgia, serif;
+
+    color: #59451e;
+
+}
+
+ 
+
+.card {
+
+    width: min(92vw, 430px);
+
+    height: min(90dvh, 820px);
+
+    min-height: 550px;
+
+    background: #fff4ce;
+
+    border: 12px solid #70552c;
+
+    outline: 4px solid #d8b85f;
+
+    border-radius: 48px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    box-shadow: 0 20px 45px #70552c44;
+
+}
+
+ 
+
+.page {
+
+    display: none;
+
+    height: 100%;
+
+    padding: 35px 20px 85px;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    animation: fade 0.5s;
+
+}
+
+ 
+
+.page.active {
+
+    display: flex;
+
+}
+
+ 
+
+@keyframes fade {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(12px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+ 
+
+h1 {
+
+    font-size: clamp(26px, 7vw, 23px);
+
+    line-height: 1.2;
+
+    color: #654719;
+
+}
+
+ 
+
+p {
+
+    font-size: clamp(18px, 5vw, 18px);
+
+    line-height: 1.55;
+
+}
+
+ 
+
+.script {
+
+    font-family: cursive;
+
+    font-style: italic;
+
+}
+
+ 
+
+.animal {
+
+    font-size: 70px;
+
+    animation: bob 3s infinite;
+
+}
+
+.animal1 {
+
+    font-size: 30px;
+
+    animation: bob 3s infinite;
+
+}
+
+ 
+
+@keyframes bob {
+
+    50% {
+
+        transform: translateY(-10px);
+
+    }
+
+}
+
+ 
+
+button {
+
+    border: 0;
+
+    border-radius: 30px;
+
+    padding: 15px 32px;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    color: #513a16;
+
+    background: linear-gradient(#ffe79d, #d6a43e);
+
+    box-shadow: 0 10px 20px #ad812c44;
+
+    cursor: pointer;
+
+}
+
+ 
+
+button:focus-visible {
+
+    outline: 3px solid #3458ad;
+
+}
+
+ 
+
+.music {
+
+    position: absolute;
+
+    bottom: 17px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    border-radius: 50%;
+
+    width: 52px;
+
+    height: 52px;
+
+    padding: 0;
+
+    background: #d6a43e;
+
+    z-index: 5;
+
+}
+
+ 
+
+.decor {
+
+    position: absolute;
+
+    font-size: 28px;
+
+    opacity: 0.5;
+
+    pointer-events: none;
+
+}
+
+ 
+
+.d1 {
+
+    top: 17%;
+
+    left: 7%;
+
+}
+
+ 
+
+.d2 {
+
+    top: 28%;
+
+    right: 8%;
+
+}
+
+ 
+
+.d3 {
+
+    bottom: 18%;
+
+    left: 10%;
+
+}
+
+ 
+
+.d4 {
+
+    bottom: 12%;
+
+    right: 9%;
+
+}
+
+ 
+
+/* Yellow Envelope */
+
+ 
+
+.envelope {
+
+    width: min(90%, 300px);
+
+    height: 185px;
+
+    border-radius: 14px;
+
+    background: #f8c526;
+
+    position: relative;
+
+    margin: 25px 0;
+
+    box-shadow: 0 12px 20px #a7813855;
+
+    cursor: pointer;
+
+}
+
+ 
+
+.envelope::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: #ffe05b;
+
+    clip-path: polygon(0 0, 50% 58%, 100% 0);
+
+}
+
+ 
+
+.envelope::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: #ffbe20;
+
+    clip-path: polygon(0 100%, 50% 48%, 100% 100%);
+
+}
+
+ 
+
+.seal {
+
+    position: absolute;
+
+    top: 46%;
+
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    z-index: 1;
+
+    background: #c8373b;
+
+    color: white;
+
+    padding: 14px;
+
+    border-radius: 50%;
+
+}
+
+ 
+
+.letter {
+
+    background: white;
+
+    border-radius: 24px;
+
+    padding: 22px;
+
+    text-align: left;
+
+    box-shadow: 0 10px 22px #ad812c44;
+
+}
+
+ 
+
+.letter p {
+
+    font-size: 18px;
+
+}
+.letter1 p {
+
+    font-size: 13px;
+
+}
+
+ 
+
+.counter {
+
+    position: absolute;
+
+    top: 20px;
+
+    right: 20px;
+
+    color: #987b45;
+
+    font: 13px Arial;
+
+}
+
+ 
+
+@media (max-height: 640px) {
+
+    .animal {
+
+        font-size: 70px;
+
+    }
+
+    .envelope {
+
+        height: 135px;
+
+    }
+
+ 
+
+    .page {
+
+        padding-top: 15px;
+
+    }
+
+ 
+
+    h1 {
+
+        font-size: 26px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+ 
+
+<body>
+
+ 
+
+<main class="card">
+
+ 
+
+    <!-- Floating Decorations -->
+
+    <span class="decor d1">🕊️</span>
+
+    <span class="decor d2">💛</span>
+
+    <span class="decor d3">🥺</span>
+
+    <span class="decor d4">💗</span>
+
+ 
+
+    <!-- PAGE 1 -->
+
+    <section class="page active">
+
+        <span class="counter">1 / 6</span>
+
+        <div class="animal">🧸</div>
+
+        <h1>
+
+            Meenu Akka... I'm Truly Sorry 🥺
+
+        </h1>
+
+        <p class="script">
+
+            I never wanted to hurt you. Please give me a chance to make things right.
+
+        </p>
+
+        <button onclick="go(1)">
+
+            Click Here 💛
+
+        </button>
+        <p class="script">
+
+            By Your Thambi...🙁
+
+        </p>
+
+    </section>
+
+ 
+
+    <!-- PAGE 2 -->
+
+    <section class="page">
+
+        <span class="counter">2 / 6</span>
+
+ 
+
+        <div class="animal">😢🥺</div>
+
+ 
+
+        <h1>I Know I Made a Mistake</h1>
+
+ 
+
+        <p class="script">
+
+            We can't change what happened yesterday, Akka.🥺 But we can make things right today. I know I hurt you a lot, and I'm truly sorry. Please forgive me 🤍✨
+
+        </p>
+
+ 
+
+        <button onclick="go(2)">
+
+            Next →
+
+        </button>
+
+    </section>
+
+ 
+
+    <!-- PAGE 3 -->
+
+    <section class="page">
+
+        <span class="counter">3 / 6</span>
+
+        <div class="animal">🐼</div>
+
+        <h1>Please Don't Stay Angry With Me Akka 🥺</h1>
+        <p class="script">
+
+             I share all my problems with you, Akka, because I trust you so much. You always give me hope and make me feel better when I'm sad. I never want to lose this beautiful bond. 🥺❤️
+        </p>
+        <button onclick="go(3)">
+            Next →
+        </button>
+
+    </section>
+
+ 
+
+    <!-- PAGE 4 -->
+
+    <section class="page">
+
+        <span class="counter">4 / 6</span>
+
+ 
+
+        <p>
+
+            I wanted to say this the right way,<br>
+
+            here it goes...
+
+        </p>
+
+ 
+
+        <div
+
+            class="envelope"
+
+            onclick="go(4)"
+
+            role="button"
+
+            tabindex="0"
+
+            onkeydown="if(event.key==='Enter') go(4)"
+
+        >
+
+            <span class="seal">Akka</span>
+
+        </div>
+
+ 
+
+        <button onclick="go(4)">
+
+            Open It 💌
+
+        </button>
+
+    </section>
+
+ 
+
+    <!-- PAGE 5 -->
+
+    <section class="page">
+
+        <span class="counter">5 / 6</span>
+
+ 
+
+        <div class="letter">
+
+            <h2> Meenu Akka, 💛</h2>
+
+ 
+
+            <p
+
+                class="script"
+
+                id="typed"
+
+                aria-live="polite"
+
+            ></p>
+
+        </div>
+
+ 
+
+        <div class="animal1">🙁💝</div>
+
+ 
+
+        <button onclick="go(5)">
+
+            Can you please forgive me? 🥺🧸
+
+        </button>
+
+    </section>
+
+ 
+
+    <!-- PAGE 6 -->
+
+    <section class="page">
+
+        <span class="counter">6 / 6</span>
+
+ 
+
+        <div class="animal1">💌💖</div>
+
+ 
+
+        <div class="letter1">
+
+            <h2>From my heart 💛</h2>
+
+ 
+
+            <p>
+
+                After Arini, you are the most special bond in my life, Akka. After a long time, I started sharing my pain and struggles with someone, and that someone is you. You are not related to me by blood, but you are connected to my soul. You always listen to my problems, understand my feelings, and help me stay calm. ❤️🥺
+
+                You are one of the best bonds I've found this year. I felt really bad yesterday because I hurt you. Please don't ignore me, Akka. I sincerely regret what happened.🥺💕
+
+            </p>
+
+        </div>
+
+ 
+
+        <p class="script">
+
+            Once again, I'm truly sorry. Please accept my apology and forgive me. 🥺❤️
+
+        </p>
+
+    </section>
+
+ 
+
+    <!-- MUSIC BUTTON -->
+    <audio id="bgMusic" src="./akkasa.mpeg" loop></audio>
+
+    <button
+
+        class="music"
+
+        id="music"
+
+        aria-label="Play music"
+
+    >
+
+        ♫
+
+    </button>
+
+ 
+
+</main>
+
+ 
+
+<script>
+
+ 
+
+/* PAGE NAVIGATION */
+
+ 
+
+const pages = [...document.querySelectorAll(".page")];
+
+ 
+
+let typing;
+
+ 
+
+function go(n) {
+
+ 
+
+    clearInterval(typing);
+
+ 
+
+    pages.forEach((page, i) => {
+
+        page.classList.toggle("active", i === n);
+
+    });
+
+ 
+
+    /* Typing Animation on Page 5 */
+
+ 
+
+    if (n === 4) {
+
+ 
+
+        const text =
+
+            "I know saying sorry can't change what happened, " +
+
+            "but I truly mean it from my heart. " +
+
+            "Please forgive me for hurting you." +
+
+            "I never want to make you feel sad again." +
+
+            "You are very special to me, Akka. 💛" ;
+
+ 
+
+        let i = 0;
+
+ 
+
+        const el = document.getElementById("typed");
+
+ 
+
+        el.textContent = "";
+
+ 
+
+        typing = setInterval(() => {
+
+ 
+
+            el.textContent = text.slice(0, ++i);
+
+ 
+
+            if (i >= text.length) {
+
+                clearInterval(typing);
+
+            }
+
+ 
+
+        }, 35);
+
+    }
+
+}
+
+ 
+
+ 
+
+/* BACKGROUND MELODY */
+
+ 
+
+let audioCtx;
+
+let timer;
+
+let playing = false;
+
+ 
+
+document.getElementById("#bgMusic")
+
+    const music = document.getElementById("bgMusic");
+
+document.getElementById("music")
+    .addEventListener("click", async function () {
+
+        if (music.paused) {
+            try {
+                await music.play();
+                this.textContent = "Ⅱ";
+            } catch (error) {
+                alert("Please check your MP3 file.");
+            }
+        } else {
+            music.pause();
+            this.textContent = "♫";
+        }
+
+    });
+
+
+ 
+
+</script>
+
+ 
+
+</body>
+
+</html> 
